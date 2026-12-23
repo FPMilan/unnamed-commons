@@ -20,8 +20,8 @@ them, only at venues a person has chosen. No logins, no paywalls, no ticket shop
 development. It makes one request at a time per site, waits between requests, and
 follows any longer `Crawl-delay` you set.
 
-**What it keeps:** facts only: title, date, time, venue, status, and a link back to
-your page. No descriptions and no images.
+**What it keeps:** facts only: title, category, date, times, venue, status, whether it
+is sold out, and a link back to your page. No descriptions and no images.
 
 **What it respects:** `robots.txt`. Sites that refuse AI crawlers there are left out
 too, unless they give permission.
